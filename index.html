@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Este meta permite que el navegador use caracteres especiales como acentos y ñ -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Esto sirve para que la página se vea bien en celulares y se adapte al tamaño de pantalla -->
+    
+    <link rel="stylesheet" href="estilo.css">
+    <!-- Aquí se conecta el archivo CSS externo donde están los estilos de la página -->
+    
+    <title>Document</title>
+</head>
+<body>
+    <h1>Personajes</h1>
+    <main>
+        <!-- Uso de <main> para indicar el contenido principal de la página (mejora semántica y SEO) -->
+        
+        <article>
+            <!-- Cada <article> representa una tarjeta o bloque independiente de un personaje -->
+            
+            <div class="image-container">
+                <!-- Esta clase probablemente se usa en CSS para controlar tamaño o forma de la imagen -->
+                
+                <img src="https://rickandmortyapi.com/api/character/avatar/606.jpeg" alt="Personaje">
+                <!-- Imagen cargada desde una API externa (Rick and Morty API) -->
+            </div>
+
+            <h2>Personaje</h2>
+            <span>Estado de Personajes:</span>
+            <!-- El contenido aquí podría cambiar dinámicamente con JavaScript -->
+        </article>
+
+         <article>
+            <!-- Se repite la misma estructura para mantener consistencia en el diseño -->
+            
+            <div class="image-container">
+                <img src="https://rickandmortyapi.com/api/character/avatar/130.jpeg" alt="Personaje">
+            </div>
+
+            <h2>Personaje</h2>
+            <span>Estado de Personajes:</span>
+        </article>
+
+         <article>
+            <!-- Este tipo de repetición podría automatizarse con JavaScript en lugar de hacerlo manual -->
+            
+            <div class="image-container">
+                <img src="https://rickandmortyapi.com/api/character/avatar/794.jpeg" alt="Personaje">
+            </div>
+
+            <h2>Personaje</h2>
+            <span>Estado de Personajes:</span>
+        </article>
+
+         <article>
+            <!-- Otra tarjeta de personaje, siguiendo el mismo patrón -->
+            
+            <div class="image-container">
+                <img src="https://rickandmortyapi.com/api/character/avatar/35.jpeg" alt="Personaje">
+            </div>
+
+            <h2>Personaje</h2>
+            <span>Estado de Personajes:</span>
+        </article>
+    </main>
+    
+    <script src="index.js"></script>
+    <!-- Aquí se conecta el archivo JavaScript que probablemente manipula los datos o el DOM -->
+</body>
+</html>
